@@ -1,5 +1,71 @@
 [
   {
+    "time_utc": "2026-12-01T11:55:08.693551+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - Hut 8 Corp. (0001964789) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm"
+  },
+  {
+    "time_utc": "2026-12-01T11:55:08.693568+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - COPART INC (0000900075) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm"
+  },
+  {
+    "time_utc": "2026-12-01T11:55:08.693573+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - Addus HomeCare Corp (0001468328) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926038499/0001437749-26-038499-index.htm"
+  },
+  {
+    "time_utc": "2026-12-01T11:55:08.693577+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - American Bitcoin Corp. (0001755953) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm"
+  },
+  {
+    "time_utc": "2026-12-01T11:55:08.693609+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/860546/000086054626000052/0000860546-26-000052-index.htm"
+  },
+  {
+    "time_utc": "2026-12-01T11:55:08.693617+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - Coeur Mining, Inc. (0000215466) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/215466/000021546626000057/0000215466-26-000057-index.htm"
+  },
+  {
     "time_utc": "2026-11-27T15:20:30.228304+00:00",
     "region": "US",
     "source": "SEC",
@@ -21932,71 +21998,5 @@
     "percent": "",
     "title": "8-K - MOODYS CORP /DE/ (0001059556) (Filer)",
     "link": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026026383/0001628280-26-026383-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T11:37:18.254288+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - BankUnited, Inc. (0001504008) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1504008/000150400826000040/0001504008-26-000040-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T10:20:24.581659+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - Taylor Morrison Home Corp (0001562476) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1562476/000119312526168218/0001193125-26-168218-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T10:20:24.581690+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - Brand Engagement Network Inc. (0001838163) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226018419/0001493152-26-018419-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T10:20:24.581703+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - TE Connectivity plc (0001385157) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1385157/000110465926046285/0001104659-26-046285-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T10:20:24.581708+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - Otis Worldwide Corp (0001781335) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1781335/000178133526000072/0001781335-26-000072-index.htm"
-  },
-  {
-    "time_utc": "2026-04-21T20:54:23.747948+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - PREAXIA HEALTH CARE PAYMENT SYSTEMS INC. (0001350156) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1350156/000107997326000518/0001079973-26-000518-index.htm"
   }
 ]
