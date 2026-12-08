@@ -1,5 +1,49 @@
 [
   {
+    "time_utc": "2026-12-08T22:32:30.988014+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - JONES FINANCIAL COMPANIES LLLP (0000815917) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/815917/000119312526491138/0001193125-26-491138-index.htm"
+  },
+  {
+    "time_utc": "2026-12-08T22:32:30.988050+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - Celularity Inc (0001752828) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm"
+  },
+  {
+    "time_utc": "2026-12-08T22:32:30.988069+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - VEEA INC. (0001840317) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/0001213900-26-127742-index.htm"
+  },
+  {
+    "time_utc": "2026-12-08T22:32:30.988092+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - Genvor Inc (0001792941) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1792941/000121390026127740/0001213900-26-127740-index.htm"
+  },
+  {
     "time_utc": "2026-12-08T11:22:00.096210+00:00",
     "region": "US",
     "source": "SEC",
@@ -21954,49 +21998,5 @@
     "percent": "",
     "title": "8-K - First Guaranty Bancshares, Inc. (0001408534) (Filer)",
     "link": "https://www.sec.gov/Archives/edgar/data/1408534/000140853426000027/0001408534-26-000027-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T18:11:20.954252+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - NVR INC (0000906163) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/906163/000090616326000034/0000906163-26-000034-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T17:02:22.226485+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - SB FINANCIAL GROUP, INC. (0000767405) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/767405/000121390026046506/0001213900-26-046506-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T17:02:22.226537+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - AIRWA INC. (0001674440) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1674440/000149315226018493/0001493152-26-018493-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T15:53:44.413517+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - Genvor Inc (0001792941) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1792941/000190359626000160/0001903596-26-000160-index.htm"
   }
 ]

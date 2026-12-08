@@ -1,4 +1,8 @@
 time_utc,region,source,event,buyer,target,percent,title,link
+2026-12-08T22:32:30.988014+00:00,US,SEC,8-K,,,,8-K - JONES FINANCIAL COMPANIES LLLP (0000815917) (Filer),https://www.sec.gov/Archives/edgar/data/815917/000119312526491138/0001193125-26-491138-index.htm
+2026-12-08T22:32:30.988050+00:00,US,SEC,8-K,,,,8-K - Celularity Inc (0001752828) (Filer),https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm
+2026-12-08T22:32:30.988069+00:00,US,SEC,8-K,,,,8-K - VEEA INC. (0001840317) (Filer),https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/0001213900-26-127742-index.htm
+2026-12-08T22:32:30.988092+00:00,US,SEC,8-K,,,,8-K - Genvor Inc (0001792941) (Filer),https://www.sec.gov/Archives/edgar/data/1792941/000121390026127740/0001213900-26-127740-index.htm
 2026-12-08T11:22:00.096210+00:00,US,SEC,8-K,,,,8-K - Symbotic Inc. (0001837240) (Filer),https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/0001837240-26-000053-index.htm
 2026-12-08T11:22:00.096260+00:00,US,SEC,8-K,,,,8-K - CYTOKINETICS INC (0001061983) (Filer),https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm
 2026-12-08T11:22:00.096277+00:00,US,SEC,8-K,,,,8-K - NMP Acquisition Corp. (0002054876) (Filer),https://www.sec.gov/Archives/edgar/data/2054876/000121390026127430/0001213900-26-127430-index.htm
@@ -1995,7 +1999,3 @@ time_utc,region,source,event,buyer,target,percent,title,link
 2026-04-22T20:38:13.359946+00:00,US,SEC,8-K,,,,"8-K - High Roller Technologies, Inc. (0001947210) (Filer)",https://www.sec.gov/Archives/edgar/data/1947210/000175392626000704/0001753926-26-000704-index.htm
 2026-04-22T19:42:05.775939+00:00,US,SEC,8-K,,,,"8-K - SB FINANCIAL GROUP, INC. (0000767405) (Filer)",https://www.sec.gov/Archives/edgar/data/767405/000121390026046586/0001213900-26-046586-index.htm
 2026-04-22T18:11:20.954222+00:00,US,SEC,8-K,,,,"8-K - First Guaranty Bancshares, Inc. (0001408534) (Filer)",https://www.sec.gov/Archives/edgar/data/1408534/000140853426000027/0001408534-26-000027-index.htm
-2026-04-22T18:11:20.954252+00:00,US,SEC,8-K,,,,8-K - NVR INC (0000906163) (Filer),https://www.sec.gov/Archives/edgar/data/906163/000090616326000034/0000906163-26-000034-index.htm
-2026-04-22T17:02:22.226485+00:00,US,SEC,8-K,,,,"8-K - SB FINANCIAL GROUP, INC. (0000767405) (Filer)",https://www.sec.gov/Archives/edgar/data/767405/000121390026046506/0001213900-26-046506-index.htm
-2026-04-22T17:02:22.226537+00:00,US,SEC,8-K,,,,8-K - AIRWA INC. (0001674440) (Filer),https://www.sec.gov/Archives/edgar/data/1674440/000149315226018493/0001493152-26-018493-index.htm
-2026-04-22T15:53:44.413517+00:00,US,SEC,8-K,,,,8-K - Genvor Inc (0001792941) (Filer),https://www.sec.gov/Archives/edgar/data/1792941/000190359626000160/0001903596-26-000160-index.htm
