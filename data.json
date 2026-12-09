@@ -1,5 +1,16 @@
 [
   {
+    "time_utc": "2026-12-09T22:21:16.631612+00:00",
+    "region": "US",
+    "source": "SEC",
+    "event": "8-K",
+    "buyer": "",
+    "target": "",
+    "percent": "",
+    "title": "8-K - ImageneBio, Inc. (0001835579) (Filer)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1835579/000119312526492219/0001193125-26-492219-index.htm"
+  },
+  {
     "time_utc": "2026-12-08T22:32:30.988014+00:00",
     "region": "US",
     "source": "SEC",
@@ -21987,16 +21998,5 @@
     "percent": "",
     "title": "8-K - SB FINANCIAL GROUP, INC. (0000767405) (Filer)",
     "link": "https://www.sec.gov/Archives/edgar/data/767405/000121390026046586/0001213900-26-046586-index.htm"
-  },
-  {
-    "time_utc": "2026-04-22T18:11:20.954222+00:00",
-    "region": "US",
-    "source": "SEC",
-    "event": "8-K",
-    "buyer": "",
-    "target": "",
-    "percent": "",
-    "title": "8-K - First Guaranty Bancshares, Inc. (0001408534) (Filer)",
-    "link": "https://www.sec.gov/Archives/edgar/data/1408534/000140853426000027/0001408534-26-000027-index.htm"
   }
 ]
